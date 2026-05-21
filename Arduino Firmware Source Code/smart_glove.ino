@@ -21,7 +21,7 @@ const float DECAY_RATE   = 0.92;
 
 void setup() {
   Serial.begin(115200);
-  btSerial.begin(38400);  // ★ CHANGED from 9600
+  btSerial.begin(38400);  // CHANGED from 9600
 
   pinMode(10, OUTPUT);
   digitalWrite(10, HIGH);
